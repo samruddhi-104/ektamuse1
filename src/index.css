@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme{--color-ivory:#FAF8F4;--color-blush:#F0E2DF;--color-rose:#C99D9C;--color-taupe:#B5A69B;--color-ink:#302824;
+--font-serif:'Instrument Serif',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif;--font-logo:'Allura',cursive;--font-hand:'Caveat',cursive}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:#fffaf6;color:#302824;font-family:var(--font-sans);font-weight:300;overflow-x:clip}
+h1,h2,h3{font-family:var(--font-serif);font-weight:400;line-height:.98}
+a:focus-visible,button:focus-visible{outline:2px solid #302824;outline-offset:3px}
+.link{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s;padding-bottom:3px}
+.link:hover{background-size:100% 1px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 55% at 0% 0%,#ffd9d6,transparent 70%),radial-gradient(ellipse 60% 50% at 100% 25%,#ffe4cc,transparent 70%),radial-gradient(ellipse 75% 55% at 10% 75%,#fbdde4,transparent 70%),radial-gradient(ellipse 60% 50% at 100% 100%,#ffdccf,transparent 70%),#fffaf6;}
+body{background:transparent}html{background:#fffaf6;-webkit-text-size-adjust:100%}
+@custom-variant side { @media (min-width:1024px){@slot;} @media (orientation:landscape) and (min-width:640px) and (max-width:1023.98px){@slot;} }
+@custom-variant mouse (@media (hover:hover) and (min-width:768px));
